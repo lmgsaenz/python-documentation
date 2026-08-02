@@ -20,14 +20,14 @@ class Product:
         else:
             raise ValueError("Discount must be between 0 and 100")    
 
-p = Product("T-shirt", -20)
-print(p.price)        # 20
+#p = Product("T-shirt", -20) # should raise an error and NOT create the product
+#print(p.price)        # 20
 
 # p.price = -5           # should raise an error and NOT change the price
-print(p.price)         # still 20
+#print(p.price)         # still 20
 
-p.price = 25
-print(p.price)         # 25
+#p.price = 25
+#print(p.price)         # 25
 
-p.apply_discount(10)   # if you implement it
-print(p.price)         # 22.5
+#p.apply_discount(10)   # if you implement it
+#print(p.price)         # 22.5

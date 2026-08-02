@@ -11,9 +11,14 @@ Beginner-friendly notes on Python OOP.
 5. [Inheritance](05-inheritance.md)
 6. [Polymorphism](06-polymorphism.md)
 7. [Abstraction](07-abstraction.md)
+8. [Special methods (dunder)](08-dunder.md)
+9. [Composition vs Inheritance](09-composition-vs-inheritance.md)
 
 ## Code examples
 
 - [`04-encapsulation.py`](04-encapsulation.py) — `property` example with validation
 - [`05-inheritance.py`](05-inheritance.py) — inheritance with `super()` and override
 - [`06-polymorphism.py`](06-polymorphism.py) — same interface, different `area()` implementations
+- [`07-abstraction.py`](07-abstraction.py) — `ABC` and `@abstractmethod` with a repository
+- [`08-dunder.py`](08-dunder.py) — `__repr__`, `__str__`, and comparison dunders
+- [`09-composition-vs-inheritance.py`](09-composition-vs-inheritance.py) — composition with notifiers vs inheritance

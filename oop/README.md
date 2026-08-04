@@ -13,6 +13,7 @@ Beginner-friendly notes on Python OOP.
 7. [Abstraction](07-abstraction.md)
 8. [Special methods (dunder)](08-dunder.md)
 9. [Composition vs Inheritance](09-composition-vs-inheritance.md)
+10. [`@classmethod` and `@staticmethod`](10-classmethod-staticmethod.md)
 
 ## Code examples
 
@@ -22,3 +23,4 @@ Beginner-friendly notes on Python OOP.
 - [`07-abstraction.py`](07-abstraction.py) — `ABC` and `@abstractmethod` with a repository
 - [`08-dunder.py`](08-dunder.py) — `__repr__`, `__str__`, and comparison dunders
 - [`09-composition-vs-inheritance.py`](09-composition-vs-inheritance.py) — composition with notifiers vs inheritance
+- [`10-classmethod-staticmethod.py`](10-classmethod-staticmethod.py) — alternative constructor with `@classmethod` and helpers with `@staticmethod`

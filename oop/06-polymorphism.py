@@ -14,7 +14,7 @@ class Circle(Form):
         self.radius = radius
 
     def area(self):
-        return pi * self.radius ** 2
+        return pi * self.radius**2
 
 
 class Rectangle(Form):
